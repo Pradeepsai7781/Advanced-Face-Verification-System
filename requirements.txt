@@ -1,0 +1,14 @@
+tensorflow>=2.12
+opencv-python
+numpy
+Pillow
+streamlit>=1.28.0
+pandas
+plotly
+seaborn
+matplotlib
+scikit-learn
+python-dotenv
+bcrypt
+streamlit-authenticator
+streamlit-option-menu

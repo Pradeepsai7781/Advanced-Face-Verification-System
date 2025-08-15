@@ -1,0 +1,30 @@
+# Windows-compatible requirements for Enhanced Face Verification System
+# Excludes TensorFlow due to Windows Long Path issues
+
+# Core image processing (lighter alternatives)
+opencv-python>=4.8.0
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# Web framework
+streamlit>=1.28.0
+
+# Data analysis and visualization
+pandas>=2.0.0
+plotly>=5.15.0
+seaborn>=0.12.0
+matplotlib>=3.7.0
+
+# Machine learning (lighter alternatives)
+scikit-learn>=1.3.0
+
+# Utilities
+python-dotenv>=1.0.0
+bcrypt>=4.0.0
+
+# Streamlit extensions
+streamlit-authenticator>=0.2.0
+streamlit-option-menu>=0.3.0
+
+# Additional utilities
+requests>=2.31.0

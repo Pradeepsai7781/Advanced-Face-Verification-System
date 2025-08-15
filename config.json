@@ -1,0 +1,33 @@
+{
+  "verification": {
+    "similarity_threshold": 0.6,
+    "max_file_size_mb": 10,
+    "allowed_extensions": [
+      ".jpg",
+      ".jpeg",
+      ".png",
+      ".bmp"
+    ],
+    "face_detection_confidence": 0.8
+  },
+  "security": {
+    "max_login_attempts": 3,
+    "session_timeout_minutes": 30,
+    "password_min_length": 8,
+    "enable_audit_log": true
+  },
+  "ui": {
+    "theme": "light",
+    "page_title": "Enhanced Face Verification System",
+    "sidebar_state": "expanded"
+  },
+  "analytics": {
+    "enable_real_time": true,
+    "chart_theme": "plotly_white",
+    "export_formats": [
+      "csv",
+      "excel",
+      "html"
+    ]
+  }
+}

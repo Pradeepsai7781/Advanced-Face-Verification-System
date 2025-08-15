@@ -1,0 +1,23 @@
+{
+  "admin": {
+    "username": "admin",
+    "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+    "role": "admin",
+    "email": "admin@example.com",
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  "user": {
+    "username": "user",
+    "password": "3c9909afec25354d551dae21590bb26e38d53f2173b8d3dc3eee4c047e7ab1c1eb8b85103e3be7ba613b31bb5c9c36214dc9f14a42fd7a2fdb84856bca5c44c2",
+    "role": "user",
+    "email": "user@example.com",
+    "created_at": "2024-01-01T00:00:00Z"
+  },
+  "luffy": {
+    "username": "luffy",
+    "password": "5f01681dfd14665583769aae6f7e6ee5db64b3c7a50e807a0cebedd88d866b9f",
+    "role": "user",
+    "email": "saipradeep536@gmail.com",
+    "created_at": "2025-08-14T16:03:28Z"
+  }
+}
